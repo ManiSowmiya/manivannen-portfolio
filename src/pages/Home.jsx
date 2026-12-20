@@ -97,7 +97,7 @@ function Home() {
 
             <div className="profile-card">
               <div className="profile-image">
-                <img src="/mani_photo.jpg" alt="Manivannen" />
+                <img src={`${import.meta.env.BASE_URL}mani_photo.jpg`} alt="Manivannen" />
               </div>
 
               <div className="profile-info">
