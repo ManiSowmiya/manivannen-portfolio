@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import {
   Download,
   ArrowUpRight,
@@ -48,21 +49,21 @@ function Home() {
               architecture, and exceptional user experiences.
             </p>
 
-            <div className="hero-buttons">
-              <a href="/projects" className="primary-btn">
-                View My Projects
-                <ArrowUpRight size={18} />
-              </a>
+           <div className="hero-buttons">
+  <Link to="/projects" className="primary-btn">
+    View My Projects
+    <ArrowUpRight size={18} />
+  </Link>
 
-              <a
-                href="/Resume_TM_Manivannen_block.pdf"
-                download
-                className="secondary-btn"
-              >
-                Download Resume
-                <Download size={18} />
-              </a>
-            </div>
+  <a
+    href={`${import.meta.env.BASE_URL}Resume_TM_Manivannen_block.pdf`}
+    download="TM_Manivannen_Resume.pdf"
+    className="secondary-btn"
+  >
+    Download Resume
+    <Download size={18} />
+  </a>
+</div>
 
             <div className="social-links">
               <a
