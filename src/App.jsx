@@ -12,7 +12,7 @@ import "./App.css";
 
 function App() {
   return (
-    <BrowserRouter  basename="/manivannen-portfolio">
+    <BrowserRouter   basename={import.meta.env.BASE_URL}>
       <Navbar />
 
       <Routes>
